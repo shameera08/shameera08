@@ -70,12 +70,6 @@ const shameera = {
 
 </div>
 
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=shameera08&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)
-
-</div>
-
 ### 💼 Work Experience
 
 <details>
