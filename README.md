@@ -139,7 +139,7 @@ const shameera = {
 | Degree | Institution | Year | Score |
 |---|---|---|---|
 | B.E. – Computer Science & Engineering | Chettinad College of Engineering and Technology, Karur | 2023 – 2027 (7th Sem) | CGPA: 8.13/10 |
-| HSC | TNPL Matriculation Hr. Sec. School | 2023 | Completed |
+| HSC | TNPL Matriculation Hr. Sec. School | 2023 | 73.2% |
 | SSLC | TNPL Matriculation Hr. Sec. School | 2022 | 85% |
 
 </div>
