@@ -1,8 +1,8 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shameera%20Gurusheed%20Z&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Frontend%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Web%20Developer&descAlignY=62&descSize=16)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shameera%20Gurusheed%20Z&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Co-Founder%20%40%20Citizen%20AI%20%7C%20Web%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Video%20Editor&descAlignY=62&descSize=16)
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Frontend+Developer+%26+UI%2FUX+Designer;JavaScript+%7C+Node.js+%7C+REST+APIs;Building+RESCUE.AI+%26+MAYA;Currently+exploring+Python+%2B+AI%2FML)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Co-Founder+%40+Citizen+AI;Web+Developer+%7C+UI%2FUX+%26+Graphic+Designer;Video+Editor+%7C+Reels+%26+Promo+Videos;JavaScript+%7C+Node.js+%7C+REST+APIs;Building+RESCUE.AI+%26+MAYA;Currently+exploring+Python+%2B+AI%2FML)](https://git.io/typing-svg)
 
 </div>
 
@@ -12,7 +12,9 @@
 const shameera = {
     name: "Shameera Gurusheed Z",
     location: "Karur, Tamil Nadu, India",
-    degree: "B.Tech - Computer Science & Engineering",
+    role: "Co-Founder @ Citizen AI",
+    degree: "B.E. - Computer Science & Engineering",
+    creates: ["Websites", "Brand Designs", "Social Media Creatives", "Videos & Reels"],
     stack: ["JavaScript (ES6+)", "HTML5", "CSS3", "Java", "C", "Node.js", "REST APIs", "Git & GitHub", "Figma"],
     currentlyLearning: ["Python", "AI/ML", "GenAI & LLM Apps"],
     funFact: "I design the UI first, then make it move.",
@@ -47,6 +49,8 @@ const shameera = {
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=tiktok&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 <div align="center">
@@ -72,6 +76,21 @@ const shameera = {
 
 ### 💼 Work Experience
 
+<details open>
+<summary><b>Co-Founder @ <a href="https://citizenai.in">Citizen AI</a></b> — Creative & Technology Studio · Aug 2026 – Present</summary>
+<br>
+
+> `Web Development` `UI/UX Design` `Graphic Design` `Video Editing` `Client Handling`
+
+- Co-founded Citizen AI, a creative and technology studio that helps small businesses, women entrepreneurs and student founders across India grow online — *We Create, You Grow.*
+- **Websites:** design, build and deploy responsive business websites, including [citizenai.in](https://citizenai.in)
+- **Design:** logos, brand identity, social media creatives, posters and UI/UX mockups
+- **Video Editing:** Instagram reels, promo videos, project demos, audio cleanup and HD exports
+- **Client Handling:** requirement gathering through to final delivery
+- **Clients:** Learn to Success 365, JS Testing Academy, C2TA, Saravana Arisi Mandi
+
+</details>
+
 <details>
 <summary><b>Node.js & REST API Development Intern @ Adroit Technologies Innovative Solutions Pvt. Ltd.</b> — IBM Naan Mudhalvan Program · 2025</summary>
 <br>
@@ -90,6 +109,8 @@ const shameera = {
 
 | Project | Stack | Highlights |
 |---|---|---|
+| **[Citizen AI – Studio Website](https://citizenai.in)** | HTML5, CSS3, JavaScript, Cloudflare Pages | Official website of Citizen AI — designed, developed and deployed with a custom domain |
+| **[Learn to Success 365](https://learntosuccess365.in)** | Web | Client website for a CAD/CAE online training platform |
 | **[MAYA – AI Business Growth Agent](https://github.com/shameera08/-maya-app)** | Node.js, Gemini API | Built for the **Build with Gemini XPRIZE** hackathon on Devpost; an AI agent that helps small business owners find customers, create content, and grow their business — live end-to-end with Gemini (gemini-flash-latest) |
 | **[RESCUE.AI – Smart Disaster Evacuation Safety Platform](https://github.com/shameera08)** | HTML5, CSS3, JavaScript (ES6+), Git | Disaster-management web app with real-time reporting, emergency alerts, and live location tracking; responsive, reusable frontend components built with clean, version-controlled code |
 | **UI/UX Application Design Projects** | Figma | Fitness Trainer App, Glow Beauty (Skincare App), Cafe Ordering App — mobile-first login, dashboard, and ordering-flow screens with clear visual hierarchy |
@@ -117,9 +138,9 @@ const shameera = {
 
 | Degree | Institution | Year | Score |
 |---|---|---|---|
-| B.Tech – Computer Science & Engineering | Chettinad College of Engineering and Technology, Karur | Currently Pursuing (4th Sem) | CGPA: 8.15/10 |
+| B.E. – Computer Science & Engineering | Chettinad College of Engineering and Technology, Karur | 2023 – 2027 (7th Sem) | CGPA: 8.13/10 |
 | HSC | TNPL Matriculation Hr. Sec. School | 2023 | Completed |
-| SSLC | TNPL Matriculation Hr. Sec. School | 2022 | Completed |
+| SSLC | TNPL Matriculation Hr. Sec. School | 2022 | 85% |
 
 </div>
 
@@ -139,6 +160,7 @@ const shameera = {
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shameera-zafer-58a629291)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://shameera08.github.io/shameera-portfolio/)
+[![Citizen AI](https://img.shields.io/badge/Citizen_AI-FFD27A?style=flat-square&logo=googlechrome&logoColor=black)](https://citizenai.in)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shameerazafer@gmail.com)
 
 </div>
