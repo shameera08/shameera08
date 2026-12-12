@@ -1,3 +1,4 @@
+<img width="1200" height="300" alt="header" src="https://github.com/user-attachments/assets/af8cd4f3-ee17-4af3-9e67-6f6b2e0f6e87" /><img width="1200" height="120" alt="footer" src="https://github.com/user-attachments/assets/bb4982a3-b5d7-4411-946b-7e3fa8ab36f4" />
 <img src="./header.svg" width="100%" alt="Shameera Gurusheed Z"/>
 
 <div align="center">
