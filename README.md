@@ -6,23 +6,7 @@
 
 </div>
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```js
-const shameera = {
-    name: "Shameera Gurusheed Z",
-    location: "Karur, Tamil Nadu, India",
-    role: "Co-Founder @ Citizen AI",
-    degree: "B.E. - Computer Science & Engineering",
-    creates: ["Websites", "Brand Designs", "Social Media Creatives", "Videos & Reels"],
-    stack: ["JavaScript (ES6+)", "HTML5", "CSS3", "Java", "C", "Node.js", "REST APIs", "Git & GitHub", "Figma"],
-    currentlyLearning: ["Python", "AI/ML", "GenAI & LLM Apps"],
-    funFact: "I design the UI first, then make it move.",
-    motto: () => "Clean code. Clean design. Ship it."
-};
-```
-
-<br clear="right"/>
+<img width="100%" alt="About Shameera" src="https://github.com/user-attachments/assets/8cc90a95-d29e-4e81-9bae-97086953bf30" />
 
 ### 🛠️ Tech Stack
 
