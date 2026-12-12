@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:03120D,50:0E5E43,100:127A55&height=180&section=header&text=Shameera%20Gurusheed%20Z&fontSize=42&fontColor=E8C77A&animation=twinkling&fontAlignY=32&desc=Co-Founder%20%40%20Citizen%20AI%20%7C%20Web%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Video%20Editor&descAlignY=62&descSize=16)
+<img src="./header.svg" width="100%" alt="Shameera Gurusheed Z"/>
 
 <div align="center">
 
@@ -171,4 +171,4 @@ const shameera = {
 
 </div>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:03120D,50:0E5E43,100:127A55&height=120&section=footer&animation=twinkling)
+<img src="./footer.svg" width="100%" alt="footer"/>
