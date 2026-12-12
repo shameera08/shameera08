@@ -1,8 +1,8 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shameera%20Gurusheed%20Z&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Co-Founder%20%40%20Citizen%20AI%20%7C%20Web%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Video%20Editor&descAlignY=62&descSize=16)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:03120D,50:0E5E43,100:127A55&height=180&section=header&text=Shameera%20Gurusheed%20Z&fontSize=42&fontColor=E8C77A&animation=twinkling&fontAlignY=32&desc=Co-Founder%20%40%20Citizen%20AI%20%7C%20Web%20Developer%20%7C%20UI%2FUX%20Designer%20%7C%20Video%20Editor&descAlignY=62&descSize=16)
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Co-Founder+%40+Citizen+AI;Web+Developer+%7C+UI%2FUX+%26+Graphic+Designer;Video+Editor+%7C+Reels+%26+Promo+Videos;JavaScript+%7C+Node.js+%7C+REST+APIs;Building+RESCUE.AI+%26+MAYA;Currently+exploring+Python+%2B+AI%2FML)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=3FD69A&center=true&vCenter=true&width=750&lines=Co-Founder+%40+Citizen+AI;Web+Developer+%7C+UI%2FUX+%26+Graphic+Designer;Video+Editor+%7C+Reels+%26+Promo+Videos;JavaScript+%7C+Node.js+%7C+REST+APIs;Building+RESCUE.AI+%26+MAYA;Currently+exploring+Python+%2B+AI%2FML)](https://git.io/typing-svg)
 
 </div>
 
@@ -56,21 +56,21 @@ const shameera = {
 <div align="center">
 
 <a href="https://github.com/shameera08">
-  <img height="180em" src="https://github-readme-stats-seven-zeta-51.vercel.app/api?username=shameera08&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-  <img height="180em" src="https://github-readme-stats-seven-zeta-51.vercel.app/api/top-langs/?username=shameera08&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+  <img height="180em" src="https://github-readme-stats-seven-zeta-51.vercel.app/api?username=shameera08&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=03120D&title_color=3FD69A&icon_color=E8C77A&text_color=D3E3DC&border_radius=10"/>
+  <img height="180em" src="https://github-readme-stats-seven-zeta-51.vercel.app/api/top-langs/?username=shameera08&layout=compact&theme=tokyonight&hide_border=true&bg_color=03120D&title_color=3FD69A&text_color=D3E3DC&langs_count=8&border_radius=10"/>
 </a>
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=shameera08&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://github.com/shameera08)
+[![GitHub Streak](https://streak-stats.demolab.com?user=shameera08&theme=tokyonight-duo&hide_border=true&background=03120D&ring=3FD69A&fire=E8C77A&currStreakLabel=3FD69A&sideLabels=9BF5CF&dates=9DB8AD&currStreakNum=ECF6F1&sideNums=ECF6F1&stroke=0C2E23&border_radius=10)](https://github.com/shameera08)
 
 </div>
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shameera08&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shameera08&theme=tokyo-night&bg_color=03120D&color=3FD69A&line=E8C77A&point=9BF5CF&area=true&hide_border=true)
 
 </div>
 
@@ -171,4 +171,4 @@ const shameera = {
 
 </div>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:03120D,50:0E5E43,100:127A55&height=120&section=footer&animation=twinkling)
