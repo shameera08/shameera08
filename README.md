@@ -111,7 +111,13 @@ const shameera = {
 |---|---|---|
 | **[Citizen AI – Studio Website](https://citizenai.in)** | HTML5, CSS3, JavaScript, Cloudflare Pages | Official website of Citizen AI — designed, developed and deployed with a custom domain |
 | **[Learn to Success 365](https://learntosuccess365.in)** | Web | Client website for a CAD/CAE online training platform |
+| **[JS Testing Academy – AI Promo Videos](https://citizenai.in/work/js-testing-academy)** | AI Video, Design | AI animation promotional videos and creatives for a Salem training academy |
+| **[C2TA – AI Promotional Video](https://citizenai.in/work/c2ta)** | AI Video | AI-produced promotional video for a test automation company |
+| **[Citizen AI – AI Animation Series](https://citizenai.in/series)** | AI Animation, Content | AI animation stories for the Citizen AI YouTube channel and Instagram |
 | **[MAYA – AI Business Growth Agent](https://github.com/shameera08/-maya-app)** | Node.js, Gemini API | Built for the **Build with Gemini XPRIZE** hackathon on Devpost; an AI agent that helps small business owners find customers, create content, and grow their business — live end-to-end with Gemini (gemini-flash-latest) |
+| **Smart Hospital AI – Multi-Agent Healthcare Platform** *(Final Year, In Progress)* | FastAPI, PostgreSQL, Next.js, Flutter, LangGraph, Gemini API | Patient & doctor apps (32 Flutter screens), admin command center, AI Health Risk Scoring and a Doctor Co-Pilot |
+| **[SafeSignal – Community SOS Reporting Tool](https://safesignal-flax.vercel.app)** · [Demo Video](https://youtu.be/5e9dz-bnotU) | Django, React, Celery, Redis | Built for **DoraHacks 2.0**; location-based SOS reporting and real-time chat — **live** |
+| **[Smart Health Monitoring & Appointment System](https://github.com/selenophile808/smart-health-monitoring-systems)** | Flask, SQLite, Gemini API | Built for **Medverse 2026**; three-role healthcare app with AI symptom checker and appointment booking |
 | **[RESCUE.AI – Smart Disaster Evacuation Safety Platform](https://github.com/shameera08)** | HTML5, CSS3, JavaScript (ES6+), Git | Disaster-management web app with real-time reporting, emergency alerts, and live location tracking; responsive, reusable frontend components built with clean, version-controlled code |
 | **UI/UX Application Design Projects** | Figma | Fitness Trainer App, Glow Beauty (Skincare App), Cafe Ordering App — mobile-first login, dashboard, and ordering-flow screens with clear visual hierarchy |
 
@@ -139,7 +145,7 @@ const shameera = {
 | Degree | Institution | Year | Score |
 |---|---|---|---|
 | B.E. – Computer Science & Engineering | Chettinad College of Engineering and Technology, Karur | 2023 – 2027 (7th Sem) | CGPA: 8.13/10 |
-| HSC | TNPL Matriculation Hr. Sec. School | 2023 | 73.2% |
+| HSC | TNPL Matriculation Hr. Sec. School | 2023 | 73.67% |
 | SSLC | TNPL Matriculation Hr. Sec. School | 2022 | 85% |
 
 </div>
